@@ -1,0 +1,25 @@
+{
+  "name": "agency-dashboard",
+  "version": "1.0.0",
+  "description": "A performance marketing agency dashboard that enables agencies to monitor clients, advertising campaigns, key marketing metrics, budgets, and ROI through a centralized analytics platform.",
+  "main": "index.js",
+  "scripts": {
+    "dev": "nodemon index.js",
+    "start": "node index.js",
+    "test": "echo \"No tests configured yet.\""
+  },
+  "keywords": [
+    "performance-marketing",
+    "marketing-dashboard",
+    "agency",
+    "analytics",
+    "advertising",
+    "campaign-management",
+    "roi",
+    "dashboard",
+    "mongodb",
+    "nodejs"
+  ],
+  "author": "Sukhveer Singh",
+  "license": "ISC"
+}
